@@ -1,0 +1,1 @@
+Epochs run: 53 | best val_loss: 0.0786
