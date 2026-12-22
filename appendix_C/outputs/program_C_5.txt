@@ -1,0 +1,2 @@
+Blocked: Illegal transition Approved -> Deprecated
+Final state: Deprecated

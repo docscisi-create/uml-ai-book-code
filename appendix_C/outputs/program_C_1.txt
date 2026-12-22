@@ -1,0 +1,4 @@
+test_size=0.3  DecisionTreeClassifier   acc=0.933
+test_size=0.3  KNeighborsClassifier     acc=0.978
+test_size=0.5  DecisionTreeClassifier   acc=0.880
+test_size=0.5  KNeighborsClassifier     acc=0.947
