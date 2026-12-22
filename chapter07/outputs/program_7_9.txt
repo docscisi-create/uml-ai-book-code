@@ -1,0 +1,4 @@
+R2 = 0.03 | state: Rejected
+Blocked: Illegal transition Rejected -> Deployed
+R2 = 0.492 | state: Deployed
+History: Created -> Trained -> Evaluated -> Rejected -> Trained -> Evaluated -> Approved -> Deployed

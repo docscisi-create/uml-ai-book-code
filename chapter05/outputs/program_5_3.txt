@@ -1,0 +1,3 @@
+After removing duplicates: (600, 8)
+Max study_hours before: 120.0
+Max study_hours after : 40.0

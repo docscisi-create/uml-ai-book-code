@@ -1,0 +1,1 @@
+Baseline (predict mean): {'MAE': 65.5, 'RMSE': 74.9, 'R2': -0.014}

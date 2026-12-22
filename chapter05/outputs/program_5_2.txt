@@ -1,0 +1,12 @@
+  student_id gender department  attendance_pct  midterm  assignments_done  study_hours  at_risk
+0      S0000      F    Physics            78.7     16.1                 0         14.5        1
+1      S0001      F        NaN            85.5     14.5                 5         13.2        1
+2      S0002      F    Physics            88.9     20.4                 9         11.0        0
+
+Missing values:
+ department        15
+attendance_pct    41
+midterm           27
+
+Duplicates: 12
+At-risk rate: 0.288

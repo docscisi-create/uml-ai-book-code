@@ -1,0 +1,1 @@
+Ridge on test: {'MAE': 41.5, 'RMSE': 53.3, 'R2': 0.486} | alpha = 0.004

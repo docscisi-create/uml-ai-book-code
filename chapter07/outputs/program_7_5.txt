@@ -1,0 +1,6 @@
+            model  CV_R2  CV_MAE
+           Linear  0.449    45.6
+            Ridge  0.445    46.0
+            Lasso  0.442    46.2
+    Random Forest  0.415    47.6
+Gradient Boosting  0.404    47.6
