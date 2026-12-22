@@ -1,0 +1,3 @@
+Best params: {'svc__C': 10, 'svc__gamma': 'scale'}
+Best CV accuracy: 0.9859
+Test accuracy   : 0.98

@@ -1,0 +1,10 @@
+(10000, 9) | attack rate: 0.1
+attack                0        1
+duration           2.74     1.88
+bytes_sent      1107.50   602.61
+bytes_received  2992.29  1079.54
+packets           30.00    41.00
+failed_logins      0.00     0.00
+distinct_ports     2.00     5.00
+syn_ratio          0.18     0.47
+night_time         0.00     0.00

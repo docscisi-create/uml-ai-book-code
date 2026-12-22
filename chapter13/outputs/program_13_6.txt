@@ -1,0 +1,8 @@
+syn_ratio         0.2361
+packets           0.2251
+distinct_ports    0.0778
+failed_logins     0.0313
+bytes_received    0.0086
+bytes_sent        0.0063
+night_time        0.0013
+duration          0.0009

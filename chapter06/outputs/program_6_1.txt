@@ -1,0 +1,3 @@
+Images: (1797, 8, 8) | Feature matrix: (1797, 64)
+Pixel range: 0.0 - 16.0
+Class counts: [178 182 177 183 181 182 181 179 174 180]

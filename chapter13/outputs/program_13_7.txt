@@ -1,0 +1,2 @@
+Suspicious -> {'score': 0.998, 'alert': True, 'latency_ms': 20.0, 'reasons': ['failed_logins', 'distinct_ports', 'packets']}
+Normal     -> {'score': 0.0, 'alert': False, 'latency_ms': 13.4}

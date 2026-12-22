@@ -1,0 +1,2 @@
+Majority baseline : 0.102
+k-NN (k=3)        : 0.984

@@ -1,0 +1,3 @@
+Similar batch drifted features: []
+Shifted batch drifted features: 8 features
+Examples: [('mean radius', 0.413), ('mean texture', 0.355), ('mean perimeter', 0.407)]

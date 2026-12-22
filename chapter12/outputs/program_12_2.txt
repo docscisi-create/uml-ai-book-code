@@ -1,0 +1,4 @@
+('v1', 'approved')
+('v2', 'rejected')
+{'version': 'v1', 'date': '2026-12-21', 'metrics': {'accuracy': 0.9825}, 'status': 'approved'}
+{'version': 'v2', 'date': '2026-12-21', 'metrics': {'accuracy': 0.9}, 'status': 'rejected'}

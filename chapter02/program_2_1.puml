@@ -1,0 +1,13 @@
+' Program 2.1 — PlantUML listing
+' Render with https://www.plantuml.com/plantuml or the PlantUML VS Code extension.
+@startuml
+class Dataset {
+  + name : str
+  + n_samples : int
+  - features : ndarray
+  - labels : ndarray
+  + load(path : str) : void
+  + split(test_size : float) : tuple
+  + summary() : dict
+}
+@enduml

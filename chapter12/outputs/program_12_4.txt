@@ -1,0 +1,3 @@
+GET /health -> {'status': 'ok', 'model_version': 'v1'}
+POST /predict -> 200 {'model_version': 'v1', 'malignant_probability': 0.0001, 'diagnosis': 'benign'} | true label: 0
+Invalid request -> 422 List should have at least 30 items after validation, not 10

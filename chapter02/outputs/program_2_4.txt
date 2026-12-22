@@ -1,0 +1,2 @@
+{'name': 'iris', 'samples': 150, 'features': 4, 'class_counts': {0: 50, 1: 50, 2: 50}}
+(120, 4) (30, 4)

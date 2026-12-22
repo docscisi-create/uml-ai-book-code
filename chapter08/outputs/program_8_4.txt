@@ -1,0 +1,6 @@
+Layer         Output shape        Params
+hidden1       (None, 32)             992
+dropout       (None, 32)               0
+hidden2       (None, 16)             528
+output        (None, 1)               17
+Total                              1,537
