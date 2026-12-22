@@ -1,0 +1,1 @@
+Epochs: 64 | best val_accuracy: 0.9951

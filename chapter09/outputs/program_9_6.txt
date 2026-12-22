@@ -1,0 +1,2 @@
+CNN test accuracy: 0.98
+Errors: 9 of 450
