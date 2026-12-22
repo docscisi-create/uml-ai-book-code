@@ -1,0 +1,2 @@
+Layers of composite model: ['input_layer_5', 'extractor', 'dense_7']
+Trainable params: 170 | Frozen params: 160

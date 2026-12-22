@@ -1,0 +1,12 @@
+CNN-16-32
+  epoch  10: loss=1.3663  val_acc=0.7980
+  epoch  20: loss=0.4321  val_acc=0.9261
+  epoch  30: loss=0.2266  val_acc=0.9557
+  epoch  40: loss=0.1567  val_acc=0.9507
+  epoch  50: loss=0.1226  val_acc=0.9557
+  epoch  60: loss=0.0959  val_acc=0.9655
+      name  params  best_epoch  test_acc
+    MLP-64    4810          38    0.9733
+MLP-128-64   17226          47    0.9778
+ CNN-16-32    5130          56    0.9467
+ CNN-32-64   19466          31    0.9600
