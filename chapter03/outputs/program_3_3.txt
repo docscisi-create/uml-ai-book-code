@@ -1,0 +1,3 @@
+S01 | OK -> predict
+S02 | Insufficient data: attendance_pct: missing
+S03 | Insufficient data: attendance_pct: 105 outside [0, 100]; assignments_done: 12 outside [0, 10]
