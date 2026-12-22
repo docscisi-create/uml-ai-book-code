@@ -1,0 +1,2 @@
+Persistence MAE : 1.378 °C
+7-day mean MAE  : 1.825 °C
